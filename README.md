@@ -8,7 +8,7 @@
 
 | Home | Login | Main Screen |
 |------|-------|-------------|
-| ![Home](homescreen.png) | ![Login](login.png) | ![Main](mainscreen.png) |
+| ![Home](homescreen.png) | ![Login](login.png) | ![Main](mainscreen.jpeg) |
 
 | Recipes | Recipe Detail | Chicken Karhai |
 |---------|--------------|----------------|
