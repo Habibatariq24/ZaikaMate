@@ -8,15 +8,15 @@
 
 | Home | Login | Main Screen |
 |------|-------|-------------|
-| ![Home](screenshots/homescreen.png) | ![Login](screenshots/login.png) | ![Main](screenshots/mainscreen.png) |
+| ![Home](homescreen.png) | ![Login](login.png) | ![Main](mainscreen.png) |
 
 | Recipes | Recipe Detail | Chicken Karhai |
 |---------|--------------|----------------|
-| ![Recipes](screenshots/recipes.png) | ![Fetch](screenshots/recipefetch.png) | ![Karhai](screenshots/recipeofchickenkarhai.png) |
+| ![Recipes](recipes.png) | ![Fetch](recipefetch.png) | ![Karhai](recipeofchickenkarhai.png) |
 
 | Recipe Steps | Reviews & Comments | Avatar Screen |
 |-------------|-------------------|---------------|
-| ![Steps](screenshots/recipesteps.png) | ![Reviews](screenshots/review_and_comments.png) | ![Avatar](screenshots/avatarscreen.jpeg) |
+| ![Steps](recipesteps.png) | ![Reviews](review%20and%20comments.png) | ![Avatar](avatarscreen.jpeg) |
 
 ---
 
@@ -54,8 +54,6 @@ fyp-web/
 ├── recipe_fastapi_backend/       # FastAPI recipe backend
 
 │   └── main.py                   # FastAPI app entry point
-
-├── screenshots/                  # App screenshots for README
 
 ├── index.html
 
@@ -176,11 +174,10 @@ ELEVEN_LABS_API_KEY=your_elevenlabs_api_key
 ## 👩‍💻 Author
 
 **Habiba Tariq**  
-Final Year Data Science Student — FAST NUCES, Lahore  
-[GitHub](https://github.com/Habibatariq24)
+Final Year Data Science Student — FAST NUCES, Lahore
 
 ---
 
 ## 📄 License
 
-This project is licensed under the terms of the included [LICENSE](LICENSE) file.
+This project is licensed under the terms of the included LICENSE file.
