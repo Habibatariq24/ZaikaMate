@@ -6,17 +6,38 @@
 
 ## 📸 Screenshots
 
-| Home | Login | Main Screen |
-|------|-------|-------------|
-| ![Home](homescreen.png) | ![Login](login.png) | ![Main](mainscreen.jpeg) |
-
-| Recipes | Recipe Detail | Chicken Karhai |
-|---------|--------------|----------------|
-| ![Recipes](recipes.png) | ![Fetch](recipefetch.png) | ![Karhai](recipeofchickenkarhai.png) |
-
-| Recipe Steps | Reviews & Comments | Avatar Screen |
-|-------------|-------------------|---------------|
-| ![Steps](recipesteps.png) | ![Reviews](review%20and%20comments.png) | ![Avatar](avatarscreen.jpeg) |
+<table>
+  <tr>
+    <td align="center"><b>Home</b></td>
+    <td align="center"><b>Login</b></td>
+    <td align="center"><b>Main Screen</b></td>
+  </tr>
+  <tr>
+    <td><img src="homescreen.png" width="220"/></td>
+    <td><img src="login.png" width="220"/></td>
+    <td><img src="mainscreen.jpeg" width="220"/></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Recipes</b></td>
+    <td align="center"><b>Recipe Detail</b></td>
+    <td align="center"><b>Chicken Karhai</b></td>
+  </tr>
+  <tr>
+    <td><img src="recipes.png" width="220"/></td>
+    <td><img src="recipefetch.png" width="220"/></td>
+    <td><img src="recipeofchickenkarhai.png" width="220"/></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Recipe Steps</b></td>
+    <td align="center"><b>Reviews & Comments</b></td>
+    <td align="center"><b>Avatar Screen</b></td>
+  </tr>
+  <tr>
+    <td><img src="recipesteps.png" width="220"/></td>
+    <td><img src="review%20and%20comments.png" width="220"/></td>
+    <td><img src="avatarscreen.jpeg" width="220"/></td>
+  </tr>
+</table>
 
 ---
 
@@ -33,35 +54,24 @@
 ---
 
 ## 🗂️ Project Structure
+
+```
 fyp-web/
-
 ├── src/                          # React frontend source
-
 │   ├── components/               # Reusable UI components
-
 │   ├── pages/                    # Page-level components
-
 │   └── assets/                   # Images, models, fonts
-
 ├── public/                       # Static assets
-
 ├── backend/                      # LiveKit agent backend
-
 │   ├── agent.py                  # LiveKit voice agent
-
 │   └── main.py                   # Backend entry point
-
 ├── recipe_fastapi_backend/       # FastAPI recipe backend
-
 │   └── main.py                   # FastAPI app entry point
-
 ├── index.html
-
 ├── vite.config.js
-
 ├── package.json
-
 └── .env                          # (not committed) API keys
+```
 
 ---
 
